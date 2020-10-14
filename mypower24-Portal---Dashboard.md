@@ -5,6 +5,8 @@ The dashboard is the main page. It shows all information on the installation at 
 
 ## 1.1 Example screenshot for residential installation
 
+![Residential Dashboard](https://user-images.githubusercontent.com/47352943/95991817-843f7300-0e2d-11eb-8066-93d714d936d0.png)
+
 
 ## 1.2 Example screenshot for commercial installation
 
