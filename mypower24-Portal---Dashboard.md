@@ -1,11 +1,12 @@
 
 
 # 1.Introduction & available information
-The dashboard is the main page. It shows all information on the installation at a glance.
+The dashboard is the main page. It shows all information on the installation at a glance, as well as some environmental and commercial information
 
-## 1.1 Introduction video
+## 1.1 Example screenshot for residential installation
 
-## 1.2 Example screenshot for yacht installation
+
+## 1.2 Example screenshot for commercial installation
 
 
 ## 1.3 Example screenshot for ESS installation
