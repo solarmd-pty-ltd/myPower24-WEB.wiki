@@ -9,6 +9,7 @@ The dashboard is the main page. It shows all information on the installation at 
 
 
 ## 1.2 Example screenshot for commercial installation
+![Commercial Dashboard](https://user-images.githubusercontent.com/47352943/95992302-1b0c2f80-0e2e-11eb-83b4-218ed73ffa2b.png)
 
 
 ## 1.3 Example screenshot for ESS installation
