@@ -26,7 +26,7 @@ BmsEm_Level3	Developer access
 BmsEm_Level4	Io control access					
 BmsEm_Level5	Production access					
 Prod_Level1	Battery production userLevel					
-LoggerV1_Leve19	Production logger					
+# LoggerV1_Leve19	Production logger					
 AxpertAi_Level1	Installer Basic					
 AxpertAi_Level2	Installer Advanced					
 AxpertAi_Level3	Developer Basic					
