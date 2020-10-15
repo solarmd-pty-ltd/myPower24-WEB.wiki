@@ -15,6 +15,8 @@
 
 # Production 
 
+To be able to access this tab you have to have a [production access role ](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles#loggerv1_leve19production-logger)
+
 # Interfaces
 
 ## Ethernet local / WiFi Ap
