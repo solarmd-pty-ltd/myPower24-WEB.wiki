@@ -4,13 +4,39 @@
 
 # Actual Values
 
+This tab provides Hardware and software information as well as some important data like CPU speed, average CPU memory, etc.
 
+![Logger actual values](https://user-images.githubusercontent.com/47352943/96142538-832c4580-0f02-11eb-8d6f-e9de3898591f.png)
 
 # Config
 
+Config tab allows setting up special device setting configurations, which may be not available as a setting on the particular device.
+
+you would require to have [level2 parameters edit role ](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles#loggerv1_level2parameters-edit) to access this tab
 
 # Network
 
+This tab is used for ethernet and wifi connectivity/internet or local.
+
+The for main adapters of Logger v2.03 are:
+
+* wlan0
+
+![wlan0 loggerV2.12](https://user-images.githubusercontent.com/47352943/96143561-7eb45c80-0f03-11eb-811f-e929b54e1d90.png)
+
+The client can see if the address is set to static or dhcp, the internet status, mac address, as well as all the TCP/IP DHCP INFO. 
+
+The internet connection status is displayed, as well as the SSID and the speed.
+
+If you connect for the first time to the internet, you would need to choose the available SSID and type in the wifi password.
+
+* eth1
+Eth1 is used to connect locally to the logger via cable, you can use this port to connect to other ethernet device and provide them with internet connectivity if the logger has internet via the wlan0 or eth0.
+
+* eth0
+Eth1 is used for cable connection to the logger to provide the logger with the internet. You can set the TCP/IP address to dhcp or Static.
+* uap0
+this is a wifi client connection, allowing other wifi devices to connect to the logger. the SSID and password are displayed on the front label of the logger v2.
 
 # LOG
 
