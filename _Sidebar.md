@@ -6,5 +6,13 @@
 
 ***
 
-**[My Devices](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Virtual-Devices)**
+**[My Devices](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices)**
+
+***
+
+**[Events](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Events)**
+
+***
+
+**[Advanced User](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Advanced-User)**
 
