@@ -9,17 +9,16 @@ This is a typical role for an installer or user with multiple installations and 
 
 				
 # BmsPl_Level1	BmsPl advanced output control					
-BmsPl_Level2	BmsPl basic settings	
-![Picture example](https://user-images.githubusercontent.com/47352943/96112184-8ca5b580-0ee2-11eb-9b38-e1b37691feb0.png)				
-BmsPl_Level3	BmsPl advanced settings					
-LoggerV1_Level1	Subdevice list edit					
-LoggerV1_Level2	Parameters edit					
-Administrator						
-SuperUser	Access to advanced context					
-Axpert_Level1	Settings access					
-Axpert_Level2	Console access					
-BmsPl_Level4	BmsPl developer settings					
-LoggerV1_Llevel3	SSH console access					
+# BmsPl_Level2	BmsPl basic settings				
+# BmsPl_Level3	BmsPl advanced settings					
+# LoggerV1_Level1	Subdevice list edit					
+# LoggerV1_Level2	Parameters edit					
+# Administrator						
+# SuperUser	Access to advanced context					
+# Axpert_Level1	Settings access					
+# Axpert_Level2	Console access					
+# BmsPl_Level4	BmsPl developer settings					
+# LoggerV1_Llevel3	SSH console access					
 PowerService_Level1	Edit power counter					
 BmsEm_Level1	Installer access					
 BmsEm_Level2	Admin access					
