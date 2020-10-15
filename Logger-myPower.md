@@ -42,6 +42,11 @@ Serial ports support RS232-1 communication with devices at an Interface speed of
 
 This is mainly used for [Axpert MKS/KING](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert-MKS-KING) inverters communication for physical devices or combination into a virtual Device [Axpert Ai](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert-Ai)
 
+## RS485-1
+
+This interface is used to communicate with some RS485 devices such as [Carlo Gavazzi meter](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Carlo-Gavazzi-meter) and [Sungrow String](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Sungrow-String) inverters
+
+The user needs to add the installed device and set the interface Baudrate, after this _**Scan for Device**_
 
 # SSH console
 
