@@ -38,6 +38,9 @@ Both CANBUS1 and CANBUS 2 can be changed to serve the opposite purpose
 
 ## RS232-1(Serial port)
 
+Serial ports support RS232-1 communication with devices at an Interface speed of 2400 b/s
+
+This is mainly used for [Axpert MKS/KING](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert-MKS-KING) inverters communication for physical devices or combination into a virtual Device [Axpert Ai](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert-Ai)
 
 
 # SSH console
