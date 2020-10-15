@@ -1,0 +1,1 @@
+This describes roles for Logger V2
