@@ -1,1 +1,5 @@
 "My devices" is a section of mypower24 portal, where a user can see more detailed information about [physically](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Physically-installed-Devices) existing and [Virtual Devices](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Virtual-Devices)
+
+For every [logger V2](https://www.youtube.com/watch?v=D-uEIL_zhK0&t=9s&ab_channel=SolarMD) from the installation, there are 2 [physical](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Physically-installed-Devices) - [Outputs](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/OUTPUTS-(Relay-control)) and [Logger myPower](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower)  as well as  1 [Virtual Device](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Virtual-Devices) - the [Power Manager](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-Manager)
+
+More virtual and physical devices can be added via the Logger [Logger myPower tab Interfaces](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower#interfaces) 
