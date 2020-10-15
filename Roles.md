@@ -9,7 +9,8 @@ This is a typical role for an installer or user with multiple installations and 
 
 				
 # BmsPl_Level1	BmsPl advanced output control					
-BmsPl_Level2	BmsPl basic settings					
+BmsPl_Level2	BmsPl basic settings	
+![Picture example](https://user-images.githubusercontent.com/47352943/96112184-8ca5b580-0ee2-11eb-9b38-e1b37691feb0.png)				
 BmsPl_Level3	BmsPl advanced settings					
 LoggerV1_Level1	Subdevice list edit					
 LoggerV1_Level2	Parameters edit					
