@@ -1,5 +1,7 @@
 ![Logger V2](https://static.wixstatic.com/media/8aa5ba_eabf6e721e0942da8af909aaad158b0e~mv2.png/v1/fill/w_850,h_396,al_c,q_85,usm_0.66_1.00_0.01/Artboard%201%20copy%206-16.webp)
 
+**_Some of the tabs are available with advanced [Roles](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles)_**
+
 # Actual Values
 
 
@@ -24,7 +26,7 @@ To be able to access this tab you have to have a [production access role ](https
 Typically supported Physical devices with Ethernet communication
 * Sunny Island 6h/8h
 * SMA Energy Meter
-* SunSpec inverters such as ABB(Fimer)
+* SunSpec inverters such as ABB (Fimer)
 
 ## CANBUS 1
 * Preconfigured for Solar MD Batteries with PL/EM/EX BMS.
@@ -51,8 +53,6 @@ This interface is used to communicate with some RS485 devices such as [Carlo Gav
 The user needs to add the installed device and set the interface Baudrate, after this _**Scan for Device**_
 
 # SSH console
-
-**_This is only for users with advanced [Roles](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles)_**
 
 Find the most useful Linux commands for quick access _**[HERE](https://www.raspberrypi.org/documentation/linux/usage/commands.md)**_
 
