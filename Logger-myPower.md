@@ -50,6 +50,8 @@ The user needs to add the installed device and set the interface Baudrate, after
 
 # SSH console
 
+**_This is only for users with advanced [Roles](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles)_**
+
 
 # Installed Devices
 
