@@ -1,0 +1,1 @@
+This describes tabs in Logger myPower
