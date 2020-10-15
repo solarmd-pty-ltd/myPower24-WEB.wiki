@@ -54,7 +54,15 @@ The user needs to add the installed device and set the interface Baudrate, after
 
 **_This is only for users with advanced [Roles](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles)_**
 
+Find the most useful Linux commands for quick access _**[HERE](https://www.raspberrypi.org/documentation/linux/usage/commands.md)**_
+
+You need to have [SSH console access role](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles#loggerv1_llevel3ssh-console-access) to be able to see this field.
+
 
 # Installed Devices
 
+Once the [Interfaces](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower#interfaces) are enabled for the devices and the physical installation is completed, the installed devices appear in this tab, indicating the status of the device, firmware, and software version. You need to have [Subdevice edit role](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Roles#loggerv1_level1subdevice-list-edit) to be able to see this tab
+
 # System Settings
+
+This tab allows software reboot of the logger (restarts mypower24 software) or System Reboot (reboots Linux)
