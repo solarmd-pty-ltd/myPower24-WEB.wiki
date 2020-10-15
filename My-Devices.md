@@ -1,0 +1,1 @@
+"My devices" is a section of mypower24 portal, where a user can see more detailed information about [physically](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Physically-installed-Devices) existing and [Virtual Devices](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Virtual-Devices)
