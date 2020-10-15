@@ -3,3 +3,5 @@
 For every [logger V2](https://www.youtube.com/watch?v=D-uEIL_zhK0&t=9s&ab_channel=SolarMD) from the installation, there are 2 [physical](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Physically-installed-Devices) - [Outputs](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/OUTPUTS-(Relay-control)) and [Logger myPower](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower)  as well as  1 [Virtual Device](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Virtual-Devices) - the [Power Manager](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-Manager)
 
 More virtual and physical devices can be added via the Logger [Logger myPower tab Interfaces](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower#interfaces) 
+
+![Typical My Devices section of Logger V2](https://user-images.githubusercontent.com/47352943/96112184-8ca5b580-0ee2-11eb-9b38-e1b37691feb0.png)
