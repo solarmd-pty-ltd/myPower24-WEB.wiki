@@ -4,3 +4,5 @@ The history data represents a customize-able graph of the selected [Power Types]
 
 In Tab _**Power**_, one can up to 7 history days of the selected Power Types or Groups.
 * 
+
+Test
