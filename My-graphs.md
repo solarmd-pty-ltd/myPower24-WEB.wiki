@@ -2,6 +2,8 @@
 
 The history data represents a customisable graph of the selected [Power Types](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-types).
 
+## Power tab
+
 ![History graph](https://user-images.githubusercontent.com/72873730/96557015-03172e80-12ba-11eb-921e-74d744aadfcf.png)
 Above is the overview of the __Power__ tab.
 
@@ -47,4 +49,7 @@ You can customise your graph by clicking on the gear icon.  Here you have the op
 
 Graph data can be downloaded in multiple formats by clicking on the download icon and selecting your desired output format.  
 
+<br />
+<br />
 
+## Energy tab
