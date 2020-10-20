@@ -4,7 +4,7 @@ The history data represents a customisable graph of the selected [Power Types](h
 
 ![History graph](https://user-images.githubusercontent.com/72873730/96557015-03172e80-12ba-11eb-921e-74d744aadfcf.png)
 
-<p align="center">Above is the overview of the __Power__ tab.
+Above is the overview of the __Power__ tab.
 <br />
 <br />
 <br />
