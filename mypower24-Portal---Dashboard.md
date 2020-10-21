@@ -5,7 +5,7 @@ The dashboard is the main page. It shows all the information of the installation
 
 ***
 
-The dashboard represents visualized real-time power values from different sources. Each balloon shows current Power, the accumulated daily energy, and the accumulated total energy based on the power. The balloons shows also the ratio of the power vs the maximum power which the devices can supply. 
+The dashboard represents visualized real-time power values from different sources. Each balloon shows current Power, the accumulated daily energy, and the accumulated total energy based on the power. The balloons show the ratio of the power vs the maximum power which the devices can supply. 
 
 ## 1.1 Example screenshot for residential installation
 
