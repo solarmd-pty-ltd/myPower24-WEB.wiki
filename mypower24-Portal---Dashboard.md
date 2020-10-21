@@ -1,15 +1,26 @@
 
 
 # 1.Introduction & available information
-The dashboard is the main page. It shows all information on the installation at a glance, as well as some environmental and commercial information
+The dashboard is the main page. It shows all the information of the installation at a glance, as well as some environmental and commercial information.
 
 ***
 
-The dashboard represents visualized real-time power values from different sources. each balloon shows Power at the moment, the accumulated daily energy, and the accumulated total energy based on the power. The balloon shows also the ratio of the power vs the maximum power which the device can supply. 
+The dashboard represents visualized real-time power values from different sources. Each balloon shows current Power, the accumulated daily energy, and the accumulated total energy based on the power. The balloons shows also the ratio of the power vs the maximum power which the devices can supply. 
 
 ## 1.1 Example screenshot for residential installation
 
 ![Residential Dashboard](https://user-images.githubusercontent.com/47352943/95991817-843f7300-0e2d-11eb-8066-93d714d936d0.png)
+
+### Grid
+
+![grid](https://user-images.githubusercontent.com/72873730/96710167-f834ca80-139b-11eb-8f7a-06655a019e1a.png)
+
+* 1 - Displays the current grid usage.
+* 2 - Displays the usage for today.
+* 3 - Displays the total usage since inception.
+
+
+
 
 The residential dashboard shows also environmental, financial benefits, and energy usage, based on calculations connected to the produced PV energy.
 
