@@ -1,4 +1,4 @@
-# my Graphs > History Data
+# My graphs > History data
 
 The history data represents a customisable graph of the selected [Power Types](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-types).
 
