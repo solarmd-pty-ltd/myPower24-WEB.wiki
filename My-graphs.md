@@ -12,7 +12,7 @@ Above is the overview of the __Power__ tab.
 
 ![Graph info](https://user-images.githubusercontent.com/72873730/96560476-a36f5200-12be-11eb-84ad-a526e81a089a.png)
 
-You can view data on the graph by hovering your mouse curser over the graph.  This will display all of the selected Power Types or Groups at a given point in time in an easy to read format.  
+You can view data on the graph by hovering your mouse curser over the graph.  This will display all of the selected [Power Types](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-types) or Groups at a given point in time in an easy to read format.  
 
 <br />
 <br />
