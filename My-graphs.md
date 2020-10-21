@@ -5,10 +5,10 @@ My graphs provides historical data to be viewed in an easily legible format.
 The My graphs section consists of two main parts:
 
 [**History data**](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#my-graphs--history-data) 
-* [Power tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs/_edit#11-power-tab)
-* [Energy tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs/_edit#12-energy-tab)
+* [Power tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#11-power-tab)
+* [Energy tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#12-energy-tab)
 
-[**History Comparator**](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs/_edit#my-graphs--history-comparator)
+[**History Comparator**](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#my-graphs--history-comparator)
 
 ***
 
