@@ -8,7 +8,7 @@ The My graphs section consists of two main parts:
 * [Power tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs/_edit#11-power-tab)
 * [Energy tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs/_edit#12-energy-tab)
 
-**History Comparator**
+[**History Comparator**](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs/_edit#my-graphs--history-comparator)
 
 ***
 
@@ -105,3 +105,11 @@ The date can be changed by clicking on the calendar icon and selecting a new his
 Graph data can be downloaded in multiple formats by clicking on the download icon and selecting your desired output format.
 
 ***
+
+![Energy tab - display](https://user-images.githubusercontent.com/72873730/96728520-7e5d0b00-13b4-11eb-935b-897f729ea1e8.png)
+
+As with the [History data](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs/_edit#my-graphs--history-data)  graph, the view can be customised by clicking on the gear icon.  Here you have the option to customise the look and feel of the data being displayed.
+
+***
+
+# My graphs > History Comparator
