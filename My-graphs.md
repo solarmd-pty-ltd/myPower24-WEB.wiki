@@ -163,6 +163,6 @@ Graph data can be downloaded in multiple formats by clicking on the download ico
 
 ***
 
-[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#my-graphs--history-data) 
+[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#my-graphs) 
 
 
