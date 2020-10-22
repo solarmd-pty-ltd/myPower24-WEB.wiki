@@ -37,4 +37,4 @@ The devices are displayed with a connection and error status at the top of each 
 ***
 
 ***
-[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices/#my-devices)
+[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices#my-devices)
