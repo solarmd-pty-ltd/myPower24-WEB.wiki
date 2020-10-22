@@ -9,39 +9,56 @@ Looking for mypower24 portal information?
 All support enquires should follow the directions here - [Solar MD support](http://www.solarmd.com/support-solarmd)
 
 
-Want to help to improve the documentation?<br />
+Want to help to improve the documentation?
+
 Request to be a Solar MD Contributor by sending an e-mail to support@solarmd.co.za and sharing your GitHub account with us. 
 
 # mypower24 Portal
 
-## [Dashboard](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/mypower24-Portal---Dashboard)
+Below is an overview of the available menu options on the mypower24 portal.
+
+![Menu overview](https://user-images.githubusercontent.com/72873730/96860183-bc186d00-1462-11eb-8c47-1507d21b069d.png)
+
 ***
-## [My graphs](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs)
+### [Dashboard](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/mypower24-Portal---Dashboard)
 ***
-## [My Devices](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices)
+### [My graphs](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs)
 ***
-## [Events](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Events)
+- #### [History data](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#my-graphs--history-data)
 ***
-## [Advanced User](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Advanced-User)
+- #### [History Comparator](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#my-graphs--history-comparator)
 ***
-## [Settings]()
+### [My Devices](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices)
 ***
-## [Start Chat]()
+### [Events](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Events)
 ***
-## []()
+### [Advanced User](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Advanced-User)
 ***
-## []()
+- #### [Logger List]()
 ***
-## []()
+- #### [Loggers Map]()
 ***
-## []()
+- #### [User List]()
 ***
-## []()
+### [History Data Edit]()
 ***
-## []()
+- #### [History Power Edit]()
 ***
-## []()
+- #### [History Storage Edit]()
 ***
-## []()
+### [Settings]()
 ***
-## []()
+- #### [Layout]()
+***
+- - ##### [Dashboard Settings]()
+***
+- - ##### [Themes]()
+***
+- - ##### [Visualization]()
+***
+- - ##### [Orientation]()
+***
+- #### [General settings]()
+***
+### [Start Chat]()
+***
