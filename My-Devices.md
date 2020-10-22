@@ -14,27 +14,25 @@ The devices are displayed with a connection and error status at the top of each 
 ***
 - All devices are online.
 
-![online devices](https://user-images.githubusercontent.com/72873730/96872586-1b32ad80-1474-11eb-8611-98543eb9fa4e.png)
+![online devices](https://user-images.githubusercontent.com/72873730/96873667-88930e00-1475-11eb-9636-22749f46094f.png)
 
 ***
 
 - All devices are offline.
 
-![offline devices](https://user-images.githubusercontent.com/72873730/96872582-1a9a1700-1474-11eb-9e36-7be22e139824.png)
+![offline devices](https://user-images.githubusercontent.com/72873730/96873665-88930e00-1475-11eb-9b0e-d3647f9d39cd.png)
 
 ***
 
 - A mixture of online and offline devices.
 
-![mixed devices](https://user-images.githubusercontent.com/72873730/96872580-1968ea00-1474-11eb-9b6d-433d434a1f7d.png)
+![mixed devices](https://user-images.githubusercontent.com/72873730/96873662-87fa7780-1475-11eb-9dd7-f79858b82ec9.png)
 
 ***
 
 - Devices in an error or warning state.
 
-![error device](https://user-images.githubusercontent.com/72873730/96872593-1c63da80-1474-11eb-9350-fc3246c56525.png)
-
-***
+![error device](https://user-images.githubusercontent.com/72873730/96874016-f3444980-1475-11eb-98aa-b25222c8c45f.png)
 
 ***
 [Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices#my-devices)
