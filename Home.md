@@ -34,19 +34,19 @@ Below is an overview of the available menu options on the mypower24 portal.
 ***
 ### [Advanced User](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Advanced-User)
 ***
-- #### [Logger List]()
+- #### [Logger List](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-List)
 ***
-- #### [Loggers Map]()
+- #### [Loggers Map](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Loggers-Map)
 ***
-- #### [User List]()
+- #### [User List](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/User-List)
 ***
-### [History Data Edit]()
+### [History Data Edit](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/History-Data-Edit)
 ***
 - #### [History Power Edit]()
 ***
 - #### [History Storage Edit]()
 ***
-### [Settings]()
+### [Settings](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Settings)
 ***
 - #### [Layout]()
 ***
