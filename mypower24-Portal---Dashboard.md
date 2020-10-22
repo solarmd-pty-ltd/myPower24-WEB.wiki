@@ -71,7 +71,7 @@ In the below example the PV is supplying 190 kW which is around 90% of the total
 
 ***
 
-[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/mypower24-Portal---Dashboard#1introduction--available-information)
+[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/mypower24-Portal---Dashboard#dashboard)
 
 
 
