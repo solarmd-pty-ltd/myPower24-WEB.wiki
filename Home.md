@@ -60,7 +60,7 @@ Below is an overview of the available menu options on the mypower24 portal.
 ***
 - #### [General settings]()
 ***
-### [Start Chat]()
+### [Start Chat](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Start-Chat)
 ***
 
 [Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki#support)
