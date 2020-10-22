@@ -1,1 +1,0 @@
-OUTPUTS (Relay control) examples 
