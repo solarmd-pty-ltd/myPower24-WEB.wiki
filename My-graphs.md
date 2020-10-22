@@ -113,3 +113,56 @@ As with the [History data](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki
 ***
 
 # My graphs > History Comparator
+
+The History Comparator allows you to compare historical data from two separate date ranges simultaneously.
+
+## 2. Overview
+
+![overview](https://user-images.githubusercontent.com/72873730/96828887-b60d9680-1438-11eb-997f-6d6b04cb60f5.png)
+
+Above is the overview of the __History Comparator__.
+
+***
+
+![slider](https://user-images.githubusercontent.com/72873730/96828894-b7d75a00-1438-11eb-92b4-66d02dca98aa.png)
+
+1. Start by adjusting the slider for your desired date range. 
+2. Click on the upper calendar to choose your primary end date.
+3. Click on the lower calendar to select your secondary date range for comparison.
+4. Click on the graph icon next to the lower calendar to apply the comparison the the graph.
+
+***
+
+![slider 2](https://user-images.githubusercontent.com/72873730/96828893-b7d75a00-1438-11eb-8936-941b6922822b.png)
+
+Once you've added the comparison graph, it will reflect as above.  You can delete the graph by clicking on the dustbin icon.
+
+***
+
+![power types](https://user-images.githubusercontent.com/72873730/96828891-b73ec380-1438-11eb-9b80-af5b01e28d02.png)
+
+This displays the available Power Types. They can be hidden from the graph by clicking on them. Hidden Power Types will indicate a grey box with a cross through it. To display them once more, simply click on the Power Type.
+
+***
+
+![graph hover](https://user-images.githubusercontent.com/72873730/96828885-b60d9680-1438-11eb-9df5-69d5bf3bc2a4.png)
+
+You can view data on the graph by hovering your mouse curser over the graph. This will display all of the selected [Power Types](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-types) or Groups at a given point in time in an easy to read format.
+
+***
+
+![gear icon](https://user-images.githubusercontent.com/72873730/96828876-b3ab3c80-1438-11eb-82d6-e92186cf27ff.png)
+
+You can customise your graph by clicking on the gear icon.  Here you have the option to customise the look and feel of the data being displayed.
+
+***
+
+![Graph download](https://user-images.githubusercontent.com/72873730/96828883-b5750000-1438-11eb-8673-4c528ca4873b.png)
+
+Graph data can be downloaded in multiple formats by clicking on the download icon and selecting your desired output format.
+
+***
+
+[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-graphs#my-graphs--history-data) 
+
+
