@@ -36,7 +36,7 @@ The devices are displayed with a connection and error status at the top of each 
 
 ***
 
-#### Device list
+## Device list
 * [Outputs-(Relay-control)](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Outputs-(Relay-control))
 * [Logger myPower](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower)
 * [Power Manager](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-Manager)
@@ -51,8 +51,8 @@ __CANBUS__
 * Oasis Bridge
 ***
 __RS-232__
-* Axpert
-* Axpert King
+* [Axpert](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert)
+* [Axpert King](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert-MKS-King)
 * [Axpert AI](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert-Ai)
 ***
 __RS-485__
