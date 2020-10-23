@@ -4,7 +4,7 @@ __My Devices__ provides the user a more detailed view about [physically](https:/
 
 For every [Logger V2](https://www.youtube.com/watch?v=D-uEIL_zhK0&t=9s&ab_channel=SolarMD) installation, the default devices displayed are two [physical](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Physically-installed-Devices) [Outputs](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Outputs-(Relay-control)), [Logger myPower](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower) and one [Virtual Device](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Virtual-Devices), [Power Manager](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-Manager).
 
-More virtual and physical devices can be added via the [Logger myPower - "Interfaces" tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower#interfaces) 
+More virtual and physical devices can be added via the [Logger myPower - "Interfaces" tab](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower#interfaces).  You can view the list of devices [here]().
 
 ![Typical My Devices section of Logger V2](https://user-images.githubusercontent.com/47352943/96112184-8ca5b580-0ee2-11eb-9b38-e1b37691feb0.png)
 
@@ -33,6 +33,40 @@ The devices are displayed with a connection and error status at the top of each 
 - Devices in an error or warning state.
 
 ![error device](https://user-images.githubusercontent.com/72873730/96874016-f3444980-1475-11eb-98aa-b25222c8c45f.png)
+
+***
+
+#### Device list
+* [Outputs-(Relay-control)](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Outputs-(Relay-control))
+* [Logger myPower](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-myPower)
+* [Power Manager](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Power-Manager)
+***
+__CANBUS__
+* Li-ion Storage PL series
+* Li-ion Storage EM series
+* Li-ion Storage EX series
+* MPPT-3000
+* Victron Bridge
+* SunnyIsland Bridge
+* Oasis Bridge
+***
+__RS-232__
+* Axpert
+* Axpert King
+* [Axpert AI](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert-Ai)
+***
+__RS-485__
+* [Carlo Gavazzi EM/ET 100 series](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Carlo-Gavazzi-meter)
+* [Sungrow Grid tie string inverter](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Sungrow-String)
+***
+__Ethernet local__
+* SMA SunnyIsland 6H/8H/12H
+* SMA Energy meter
+* Sunspec Solar inverter
+***
+__USB__
+* Axpert
+
 
 ***
 [Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices#my-devices)
