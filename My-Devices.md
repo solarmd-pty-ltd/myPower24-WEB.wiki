@@ -45,10 +45,10 @@ __CANBUS__
 * Li-ion Storage PL series
 * Li-ion Storage EM series
 * Li-ion Storage EX series
-* MPPT-3000
-* Victron Bridge
-* SunnyIsland Bridge
-* Oasis Bridge
+* [MPPT-3000](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/MPPT-3000)
+* [Victron Bridge](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Victron-Bridge)
+* [SunnyIsland Bridge](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/SunnyIsland-Bridge)
+* [Oasis Bridge](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Oasis-Bridge)
 ***
 __RS-232__
 * [Axpert](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert)
@@ -65,7 +65,7 @@ __Ethernet local__
 * Sunspec Solar inverter
 ***
 __USB__
-* Axpert
+* [Axpert](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert)
 
 
 ***
