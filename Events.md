@@ -14,7 +14,7 @@ The top bar allows you to filter your search option.
 
 * Read Only - Display events by unread or all.
 
-* Higher Levels - Include high level events in events.
+* Higher Levels - Include high level events in events tab.
 
 ***
 
@@ -30,3 +30,14 @@ Device model filter allows you to view events by device type.
 
 ***
 
+![Events settings](https://user-images.githubusercontent.com/72873730/97160845-98686600-1785-11eb-895c-81177cbabb1c.png)
+
+Event notifications can be sent via email.  Click on the Event Settings button in the top bar.
+
+![Events settings email](https://user-images.githubusercontent.com/72873730/97160842-97cfcf80-1785-11eb-80f5-57d09e73867e.png)
+
+Select the events you wish to be notified about by ticking the boxes next to the relevant event and click "Save" to apply.
+
+***
+
+[Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Events#events)
