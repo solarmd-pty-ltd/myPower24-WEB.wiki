@@ -30,13 +30,25 @@ Device model filter allows you to view events by device type.
 
 ***
 
+![Event info](https://user-images.githubusercontent.com/72873730/97287943-dcbf3900-184d-11eb-974f-3534cea30916.png)
+
+Clicking on the dropdown arrow of the event provides a detailed account of event and which device it is linked to. 
+
+***
+
 ![Events settings](https://user-images.githubusercontent.com/72873730/97160845-98686600-1785-11eb-895c-81177cbabb1c.png)
 
-Event notifications can be sent via email.  Click on the Event Settings button in the top bar.
+Event notifications can be sent via email.  Click on the Event Settings button in the top task bar.
 
 ![Events settings email](https://user-images.githubusercontent.com/72873730/97160842-97cfcf80-1785-11eb-80f5-57d09e73867e.png)
 
 Select the events you wish to be notified about by ticking the boxes next to the relevant event and click "Save" to apply.
+
+***
+
+![bottom bar](https://user-images.githubusercontent.com/72873730/97287110-d8dee700-184c-11eb-8a77-ace164cb2b34.png)
+
+Events can be marked as Read by selecting the event and clicking "Mark as read" in the bottom task bar.
 
 ***
 
