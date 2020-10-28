@@ -30,9 +30,10 @@ Device model filter allows you to view events by device type.
 
 ***
 
-![Event info](https://user-images.githubusercontent.com/72873730/97287943-dcbf3900-184d-11eb-974f-3534cea30916.png)
+![Event info tab](https://user-images.githubusercontent.com/72873730/97290085-c1096200-1850-11eb-81ef-357be521ced8.png)
 
 Clicking on the dropdown arrow of the event provides a detailed account of event and which device it is linked to. 
+- The highlighted device in blue will take you directly to the device page.
 
 ***
 
