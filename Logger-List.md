@@ -28,4 +28,16 @@ The top bar allows you to filter your available loggers.
 
 ***
 
+![Right click](https://user-images.githubusercontent.com/72873730/97581702-8e509c80-19fd-11eb-8d1a-27b257525ff7.png)
+
+Right clicking on a logger gives a few menu options.
+
+* Edit Logger - Changing the name, description, installation date, location and uploading photos.
+* Invite to logger - Send an invitation to a client to adopt the logger.
+* Disconnect logger - Disconnects the logger from the mypower24 server. (Do not use)
+* Set as current - Sets the logger as your current logger for viewing.
+* View subdevices - Opens the [My Devices](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/My-Devices) tab for the logger.
+
+***
+
 [Back to the top](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Logger-List#logger-list)
