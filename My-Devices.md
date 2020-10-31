@@ -66,7 +66,7 @@ __Ethernet local__
 ***
 __USB__
 * [Axpert](https://github.com/solarmd-pty-ltd/myPower24-WEB/wiki/Axpert)
-* 7" touch Screen Display
+* 7" Touch Screen Display
 
 
 ***
